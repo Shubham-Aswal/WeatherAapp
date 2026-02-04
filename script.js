@@ -1,6 +1,6 @@
 // calling the api and fetching the weather data
 async function fetchWeatherData(city = "pune") {
-    const apiKey = `http://api.weatherapi.com/v1/current.json?key=bce16fecdad64a50a27182407262701&q=${city}&aqi=no`;
+    const apiKey = `https://api.weatherapi.com/v1/current.json?key=bce16fecdad64a50a27182407262701&q=${city}&aqi=no`;
 
     const response = await fetch(apiKey);
     const data = await response.json();
